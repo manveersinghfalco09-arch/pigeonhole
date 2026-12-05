@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Undo history created when you run the tool inside this folder while testing
+.organizer_history.json
+.organizer_history.tmp
+
+# Local Windows shortcuts (contain machine-specific paths)
+*.lnk
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Preview output files
+preview.txt
