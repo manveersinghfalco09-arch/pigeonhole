@@ -3,7 +3,7 @@ requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "file-organizer"
+name = "pigeonhole"
 version = "0.1.0"
 description = "Tidy a messy folder in one command, and undo it if you don't like the result."
 readme = "README.md"
@@ -30,7 +30,7 @@ classifiers = [
 ]
 
 [project.scripts]
-file-organizer = "organizer:main"
+pigeonhole = "organizer:main"
 organizer = "organizer:main"
 
 [tool.setuptools]

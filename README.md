@@ -1,4 +1,4 @@
-# file-organizer
+# pigeonhole
 
 Tidy a messy folder in one command, and **undo it** if you don't like the result.
 
@@ -31,7 +31,7 @@ python organizer.py history ~/Downloads
 python organizer.py undo ~/Downloads
 ```
 
-Optional: install it as a global command (`file-organizer` or `organizer`):
+Optional: install it as a global command (`pigeonhole` or `organizer`):
 
 ```bash
 pip install .
